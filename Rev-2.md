@@ -1,8 +1,8 @@
 Rev 2 was mostly structural improvement.
 
-![V2](https://github.com/Sigmur/MTG_Scanner/blob/master/imgs/V2/V2_1.jpg)
-![V2](https://github.com/Sigmur/MTG_Scanner/blob/master/imgs/V2/V2_2.jpg)
-![V2](https://github.com/Sigmur/MTG_Scanner/blob/master/imgs/V2/V2_3.jpg)
+![V2](https://github.com/Sigmur/MTG_Scanner/blob/master/imgs/V2/V2%201.jpg)
+![V2](https://github.com/Sigmur/MTG_Scanner/blob/master/imgs/V2/V2%202.jpg)
+![V2](https://github.com/Sigmur/MTG_Scanner/blob/master/imgs/V2/V2%203.jpg)
 
 First, big structure under the whole thing to angle it correctly, anchor the main stepper motor to the structure and voila.
 
