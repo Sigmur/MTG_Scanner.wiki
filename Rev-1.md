@@ -1,5 +1,3 @@
-# Rev 1
-
 Rev 1 was the first working prototype, a card is ~8 lego wide with just a fraction of mm of room. From this i built this first machine.
 
 A lego tire is directly connected to a stepper motor to give it loads of torque. There is a secondary roll under the tire made of thin lego wheels.
